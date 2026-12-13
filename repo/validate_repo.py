@@ -5,6 +5,7 @@ Checks:
   * Packages parses into unique package/version stanzas
   * required fields exist and paths are relative
   * every referenced .deb exists and matches Size, MD5sum and SHA256
+  * legacy APT version-identity fields match the .deb control
   * Packages.gz decompresses byte-identically to Packages
   * Release MD5/SHA256 entries match the files on disk
   * every Depiction and Icon URL maps to a file in docs/
@@ -16,6 +17,8 @@ import json
 import re
 import sys
 from pathlib import Path
+
+from build_repo import APT_VERSION_FIELDS, control_from_deb
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -96,6 +99,14 @@ def main():
         if not deb.is_file():
             fail("%s: deb missing: %s" % (name, deb))
             continue
+        try:
+            control = control_from_deb(deb)
+        except (OSError, KeyError, ValueError, AssertionError, UnicodeError) as exc:
+            fail("%s: cannot read .deb control: %s" % (name, exc))
+            continue
+        for field in APT_VERSION_FIELDS:
+            if control.get(field) != fields.get(field):
+                fail("%s: %s in Packages differs from .deb control" % (name, field))
         if str(deb.stat().st_size) != fields.get("Size"):
             fail("%s: Size mismatch" % name)
         if digest(deb, "sha256") != fields.get("SHA256"):

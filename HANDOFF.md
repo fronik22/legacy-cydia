@@ -3,6 +3,14 @@
 Public source: https://fronik22.github.io/legacy-cydia/
 GitHub: https://github.com/fronik22/legacy-cydia
 
+## 2026-12-13 — Cydia same-version badges
+
+The published catalogue must not synthesize Installed-Size when a DEB omits it.
+APT 0.7.25.3 uses the field to distinguish version records. The generator and
+validator now preserve and compare the old APT version-hash fields. A native
+before/after test on iPad4,5 confirmed six duplicate version records collapse
+into their installed version; no package binaries or versions changed.
+
 ## Current state — 2026-10-30 (supersedes historical notes below)
 
 - Write target: iPad mini2 / iPad4,5 / iOS 7.1.2 only. Preserve profiles, account hooks and app data. Do not modify iPad2/iOS6.

@@ -14,7 +14,6 @@ Section: Networking
 Priority: optional
 Maintainer: mak
 Author: mak
-Installed-Size: 1171
 Homepage: https://github.com/fronik22/legacy-cydia
 Icon: https://fronik22.github.io/legacy-cydia/assets/amnezia6.png
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/com.mak.amnezia6.html
@@ -33,7 +32,6 @@ Description: FPS / CPU / RAM / GPU HUD for iOS 4-9.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 4.3), firmware (<< 10.0)
 Section: Tweaks
 Maintainer: Local
-Installed-Size: 371
 Homepage: https://github.com/fronik22/legacy-cydia
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.perfoverlay.html
 Filename: ./debs/local.perfoverlay_0.1.12_iphoneos-arm.deb
@@ -51,7 +49,6 @@ Description: Switchable local battery and per-process CPU logger for iOS6-7 (arm
 Depends: preferenceloader, firmware (>= 6.0), firmware (<< 8.0)
 Section: Utilities
 Maintainer: Local
-Installed-Size: 331
 Homepage: https://github.com/fronik22/legacy-cydia
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.legacypower.html
 Filename: ./debs/local.legacypower_1.1.1_iphoneos-arm.deb
@@ -68,7 +65,6 @@ Description: Per-game frame pacing for explicitly verified legacy game builds.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 8.0)
 Section: Tweaks
 Maintainer: Local
-Installed-Size: 194
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.legacy-game-fps.html
 Filename: ./debs/legacy-game-fps_0.2.2_iphoneos-arm.deb
 Size: 30982
@@ -87,7 +83,6 @@ Depends: firmware (>= 5.0), firmware (<< 8.0), mobilesubstrate (>= 0.9.5000), co
 Section: Tweaks
 Maintainer: Legacy iPad Tools
 Author: Legacy iPad Tools
-Installed-Size: 120
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.veteris-ipad.html
 Filename: ./debs/veteris-ipad_1.2.0_iphoneos-arm.deb
 Size: 26468
@@ -105,7 +100,6 @@ Description: Install the adapted LocalSend application using appinst.
 Depends: firmware (>= 5.0), firmware (<< 8.0), ai.akemi.appinst (>= 2.0), ai.akemi.appsyncunified
 Section: Applications
 Maintainer: Legacy iPad Tools
-Installed-Size: 1793
 Homepage: https://github.com/fronik22/legacy-cydia
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.localsend-installer.html
 Filename: ./debs/local.codex.localsend-installer_5.7.4340_iphoneos-arm.deb
@@ -124,7 +118,6 @@ Description: Install the adapted Troubadour application using appinst.
 Depends: firmware (>= 5.0), firmware (<< 8.0), ai.akemi.appinst (>= 2.0), ai.akemi.appsyncunified
 Section: Applications
 Maintainer: Legacy iPad Tools
-Installed-Size: 5585
 Homepage: https://github.com/fronik22/legacy-cydia
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.troubadour-installer.html
 Filename: ./debs/local.codex.troubadour-installer_1.6.447_iphoneos-arm.deb
@@ -143,7 +136,6 @@ Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate
 Section: Tweaks
 Maintainer: Legacy iPad Tools
 Author: Legacy iPad Tools
-Installed-Size: 183
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.blastron-revival.html
 Filename: ./debs/blastron-revival_0.1.15_iphoneos-arm.deb
 Size: 55538
@@ -161,7 +153,6 @@ Depends: firmware (>= 4.3), firmware (<< 8.0), gsc.armv7
 Section: System
 Priority: optional
 Maintainer: Legacy iOS compatibility project
-Installed-Size: 1124
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.legacy-timezone.html
 Filename: ./debs/local.codex.legacy-timezone_2026e-2_iphoneos-arm.deb
 Size: 359566
@@ -177,7 +168,6 @@ Description: Explicit root-operated no-passcode screen access for device tests.
 Depends: mobilesubstrate, firmware (>= 4.3), firmware (<< 8.0)
 Section: Development
 Maintainer: Legacy iPad Tools
-Installed-Size: 203
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.device-access.html
 Filename: ./debs/device-access_1.1.0_iphoneos-arm.deb
 Size: 33404
@@ -193,7 +183,6 @@ Description: Shared LLVM libc++ and libc++abi for armv7 iOS 4.3.x.
 Depends: firmware (>= 4.3), firmware (<< 5.0)
 Section: Development
 Maintainer: Legacy iPad Tools
-Installed-Size: 798
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.libcxx-ios4.html
 Filename: ./debs/libcxx-ios4_1.0.0_iphoneos-arm.deb
 Size: 270470
@@ -209,7 +198,6 @@ Description: Corrects the iOS 4.3.3 real-time decode hint for iPad 2 1080p60 H.2
 Depends: mobilesubstrate, firmware (= 4.3.3)
 Section: Tweaks
 Maintainer: Legacy iPad Tools
-Installed-Size: 68
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.legacy60.html
 Filename: ./debs/legacy60_1.0.0_iphoneos-arm.deb
 Size: 17042
@@ -225,7 +213,6 @@ Description: Allows native AssetsLibrary access in LocalSend on iOS 4.3.3 withou
 Depends: mobilesubstrate, firmware (= 4.3.3)
 Section: Tweaks
 Maintainer: Legacy iPad Tools
-Installed-Size: 69
 Depiction: https://fronik22.github.io/legacy-cydia/depictions/local.codex.localsend-photos.html
 Filename: ./debs/localsend-photos_1.0.0_iphoneos-arm.deb
 Size: 17198

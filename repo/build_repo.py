@@ -24,9 +24,15 @@ DEBS = DOCS / "debs"
 DEPICTIONS = DOCS / "depictions"
 BASE_URL = os.environ.get("REPO_BASE_URL", "https://fronik22.github.io/legacy-cydia").rstrip("/")
 
+# Fields entering APT 0.7's version hash. In particular Installed-Size
+# must be absent in Packages when it is absent in the .deb control, or
+# Cydia sees two package records with the same version and offers an upgrade.
+APT_VERSION_FIELDS = (
+    "Installed-Size", "Depends", "Pre-Depends", "Conflicts", "Breaks", "Replaces",
+)
 FIELDS = [
-    "Package", "Name", "Version", "Architecture", "Description", "Depends",
-    "Conflicts", "Replaces", "Provides", "Section", "Priority", "Maintainer",
+    "Package", "Name", "Version", "Architecture", "Description", "Depends", "Pre-Depends",
+    "Conflicts", "Breaks", "Replaces", "Provides", "Section", "Priority", "Maintainer",
     "Author", "Installed-Size", "Homepage", "Icon", "Depiction", "Filename",
     "Size", "MD5sum", "SHA256",
 ]
@@ -70,12 +76,6 @@ def sha(path, algorithm):
         for chunk in iter(lambda: handle.read(1 << 20), b""):
             digest.update(chunk)
     return digest.hexdigest()
-
-
-def installed_size(deb):
-    members = ar_members(deb.read_bytes())
-    with tarfile.open(fileobj=io.BytesIO(members["data.tar.gz"]), mode="r:gz") as tar:
-        return sum(m.size for m in tar.getmembers() if m.isfile()) // 1024
 
 
 def stanza(fields):
@@ -154,7 +154,6 @@ def main():
         fields["Size"] = str(target.stat().st_size)
         fields["MD5sum"] = sha(target, "md5")
         fields["SHA256"] = sha(target, "sha256")
-        fields["Installed-Size"] = fields.get("Installed-Size") or str(installed_size(target))
         fields["Depiction"] = "%s/depictions/%s.html" % (BASE_URL, entry["id"])
         fields.pop("Icon", None)
         if entry.get("icon"):

@@ -1,5 +1,14 @@
 # Actions / findings
 
+2026-12-13: fixed false same-version upgrades in legacy Cydia. The index
+generator added Installed-Size even when the DEB control omitted it. APT 0.7
+includes this field in its version hash, so Cydia compared two records with the
+same displayed version. Preserve the DEB control fields and validate the index
+against each DEB. All 13 DEB payloads are unchanged. On iPad4,5 / 7.1.2, APT
+0.7.25.3 reproduced duplicate records for all six installed packages using the
+old index and merged each with its installed record using the corrected index.
+No package install or firmware change was needed for the A/B test.
+
 2026-10-28: user requests addable GitHub-hosted Cydia repo containing our work, with iOS7-specific support. Existing account fronik22 authenticated. Current iOS6 inventory and old released sources reused. Senko is excluded permanently. Scope includes apps/tweaks, not republishing third-party dependency packages or original games.
 
 2026-10-28 repo build: created flat APT generator (`repo/build_repo.py`), manifest

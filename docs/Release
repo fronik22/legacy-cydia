@@ -6,10 +6,10 @@ Codename: ios-legacy
 Architectures: iphoneos-arm
 Components: main
 Description: Legacy iOS apps and tweaks by mak
-Date: Fri, 30 Oct 2026 04:49:01 UTC
+Date: Sun, 13 Dec 2026 20:48:30 UTC
 MD5Sum:
- 64006e7e4b09c35e385a7dccf807bd69 10025 Packages
- fb6dfb7af388f3e90ec331a5cbde1cd0 3396 Packages.gz
+ df772f0e73186f9fc37bd139b4456246 9763 Packages
+ c03137240b3562859b5a21769d2f3803 3337 Packages.gz
  727724639915724c112bbd24cc573bee 802966 ./debs/com.mak.amnezia6_1.3.4_iphoneos-arm.deb
  93b9836f5e8f5f27d663259a0aed8eef 71162 ./debs/local.perfoverlay_0.1.12_iphoneos-arm.deb
  e1ce003c2b5ad5be880366ef96570ba4 58850 ./debs/local.legacypower_1.1.1_iphoneos-arm.deb
@@ -24,8 +24,8 @@ MD5Sum:
  494f85aa968a7d15f0b7d6d33cc0cff8 17042 ./debs/legacy60_1.0.0_iphoneos-arm.deb
  ee7cabba3600705bfcc9f8f342b8c2c5 17198 ./debs/localsend-photos_1.0.0_iphoneos-arm.deb
 SHA256:
- 96a2f0937befe62a77a550b56955b622dad384e4f88d2a6e2ff0d04d43e292c3 10025 Packages
- 4f5824d2af9195f9b96e0ef98677312bfd93d058fae8580f95172b0d2efe1a9a 3396 Packages.gz
+ df515e5675f845b33a73291dfcef13b6b41b076d511f5113023ba83fedfefe11 9763 Packages
+ 5c52e9bf8b605f7d20947463675e5328f580d9a498a09e72a4d9e1d588b45971 3337 Packages.gz
  a5b2a5d15edfdddfe0ca7a60547ae3ca22e47d3d2cc18ca4f7629b0e4aad139e 802966 ./debs/com.mak.amnezia6_1.3.4_iphoneos-arm.deb
  9c3169ee2d6065428a70587962b3dacc8448a3adf72a43394ae0c037d07a4d03 71162 ./debs/local.perfoverlay_0.1.12_iphoneos-arm.deb
  0e7e5f0ab0d8a0c29d145b90937f3892835ff4836c18cc81a969db90c8d65c80 58850 ./debs/local.legacypower_1.1.1_iphoneos-arm.deb
